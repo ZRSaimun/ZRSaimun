@@ -141,11 +141,11 @@ This panel is **generated from live GitHub data**, not manually typed counters. 
 ## Recent GitHub activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#13](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator/pull/13) in [ZRSaimun/credit-card-utilisation-management-simulator](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator)
-2. 💪 Opened PR [#13](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator/pull/13) in [ZRSaimun/credit-card-utilisation-management-simulator](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator)
-3. 🎉 Merged PR [#12](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator/pull/12) in [ZRSaimun/credit-card-utilisation-management-simulator](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator)
-4. 💪 Opened PR [#12](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator/pull/12) in [ZRSaimun/credit-card-utilisation-management-simulator](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator)
-5. 🎉 Merged PR [#11](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator/pull/11) in [ZRSaimun/credit-card-utilisation-management-simulator](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator)
+1. 🎉 Merged PR [#14](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator/pull/14) in [ZRSaimun/credit-card-utilisation-management-simulator](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator)
+2. 💪 Opened PR [#14](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator/pull/14) in [ZRSaimun/credit-card-utilisation-management-simulator](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator)
+3. 🎉 Merged PR [#13](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator/pull/13) in [ZRSaimun/credit-card-utilisation-management-simulator](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator)
+4. 💪 Opened PR [#13](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator/pull/13) in [ZRSaimun/credit-card-utilisation-management-simulator](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator)
+5. 🎉 Merged PR [#12](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator/pull/12) in [ZRSaimun/credit-card-utilisation-management-simulator](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator)
 <!--END_SECTION:activity-->
 
 ---
