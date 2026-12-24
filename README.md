@@ -141,11 +141,11 @@ This panel is **generated from live GitHub data**, not manually typed counters. 
 ## Recent GitHub activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/ZRSaimun/CCA-Ocean/pull/1) in [ZRSaimun/CCA-Ocean](https://github.com/ZRSaimun/CCA-Ocean)
-2. 💪 Opened PR [#1](https://github.com/ZRSaimun/CCA-Ocean/pull/1) in [ZRSaimun/CCA-Ocean](https://github.com/ZRSaimun/CCA-Ocean)
-3. 🎉 Merged PR [#14](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator/pull/14) in [ZRSaimun/credit-card-utilisation-management-simulator](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator)
-4. 💪 Opened PR [#14](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator/pull/14) in [ZRSaimun/credit-card-utilisation-management-simulator](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator)
-5. 🎉 Merged PR [#13](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator/pull/13) in [ZRSaimun/credit-card-utilisation-management-simulator](https://github.com/ZRSaimun/credit-card-utilisation-management-simulator)
+1. 🎉 Merged PR [#5](https://github.com/ZRSaimun/generative-ai-citation-research-hub/pull/5) in [ZRSaimun/generative-ai-citation-research-hub](https://github.com/ZRSaimun/generative-ai-citation-research-hub)
+2. 💪 Opened PR [#5](https://github.com/ZRSaimun/generative-ai-citation-research-hub/pull/5) in [ZRSaimun/generative-ai-citation-research-hub](https://github.com/ZRSaimun/generative-ai-citation-research-hub)
+3. 🎉 Merged PR [#4](https://github.com/ZRSaimun/generative-ai-citation-research-hub/pull/4) in [ZRSaimun/generative-ai-citation-research-hub](https://github.com/ZRSaimun/generative-ai-citation-research-hub)
+4. 💪 Opened PR [#4](https://github.com/ZRSaimun/generative-ai-citation-research-hub/pull/4) in [ZRSaimun/generative-ai-citation-research-hub](https://github.com/ZRSaimun/generative-ai-citation-research-hub)
+5. 🎉 Merged PR [#3](https://github.com/ZRSaimun/generative-ai-citation-research-hub/pull/3) in [ZRSaimun/generative-ai-citation-research-hub](https://github.com/ZRSaimun/generative-ai-citation-research-hub)
 <!--END_SECTION:activity-->
 
 ---
