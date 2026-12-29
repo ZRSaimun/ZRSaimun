@@ -141,11 +141,11 @@ This panel is **generated from live GitHub data**, not manually typed counters. 
 ## Recent GitHub activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/ZRSaimun/tripbhai-LTD/pull/1) in [ZRSaimun/tripbhai-LTD](https://github.com/ZRSaimun/tripbhai-LTD)
-2. 💪 Opened PR [#1](https://github.com/ZRSaimun/tripbhai-LTD/pull/1) in [ZRSaimun/tripbhai-LTD](https://github.com/ZRSaimun/tripbhai-LTD)
-3. 🎉 Merged PR [#5](https://github.com/ZRSaimun/generative-ai-citation-research-hub/pull/5) in [ZRSaimun/generative-ai-citation-research-hub](https://github.com/ZRSaimun/generative-ai-citation-research-hub)
-4. 💪 Opened PR [#5](https://github.com/ZRSaimun/generative-ai-citation-research-hub/pull/5) in [ZRSaimun/generative-ai-citation-research-hub](https://github.com/ZRSaimun/generative-ai-citation-research-hub)
-5. 🎉 Merged PR [#4](https://github.com/ZRSaimun/generative-ai-citation-research-hub/pull/4) in [ZRSaimun/generative-ai-citation-research-hub](https://github.com/ZRSaimun/generative-ai-citation-research-hub)
+1. 🎉 Merged PR [#6](https://github.com/ZRSaimun/generative-ai-citation-research-hub/pull/6) in [ZRSaimun/generative-ai-citation-research-hub](https://github.com/ZRSaimun/generative-ai-citation-research-hub)
+2. 💪 Opened PR [#6](https://github.com/ZRSaimun/generative-ai-citation-research-hub/pull/6) in [ZRSaimun/generative-ai-citation-research-hub](https://github.com/ZRSaimun/generative-ai-citation-research-hub)
+3. 🎉 Merged PR [#1](https://github.com/ZRSaimun/tripbhai-LTD/pull/1) in [ZRSaimun/tripbhai-LTD](https://github.com/ZRSaimun/tripbhai-LTD)
+4. 💪 Opened PR [#1](https://github.com/ZRSaimun/tripbhai-LTD/pull/1) in [ZRSaimun/tripbhai-LTD](https://github.com/ZRSaimun/tripbhai-LTD)
+5. 🎉 Merged PR [#5](https://github.com/ZRSaimun/generative-ai-citation-research-hub/pull/5) in [ZRSaimun/generative-ai-citation-research-hub](https://github.com/ZRSaimun/generative-ai-citation-research-hub)
 <!--END_SECTION:activity-->
 
 ---
